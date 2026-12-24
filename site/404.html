@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Luke Tao</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f9fafb;
+      --ink: #101720;
+      --muted: #556270;
+      --link: #125e94;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1218;
+        --ink: #edf2f7;
+        --muted: #8c9aa8;
+        --link: #7dc4ec;
+      }
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 560px;
+      margin: 0 auto;
+      padding: clamp(64px, 16vh, 140px) 24px 64px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    p {
+      margin: 0 0 20px;
+      color: var(--muted);
+    }
+    a {
+      color: var(--link);
+      text-underline-offset: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Page not found</h1>
+    <p>That link does not exist on luketao.ca.</p>
+    <a href="/">Back to luketao.ca</a>
+  </main>
+</body>
+</html>
