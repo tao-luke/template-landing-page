@@ -6,6 +6,8 @@
   --ink: #101720;
   --body: #2a3441;
   --muted: #556270;
+  --chat: #7c5628;
+  --smile: #9a6220;
   --rule: #e1e6ec;
   --link: #161d26;
   --link-hover: #125e94;
@@ -27,6 +29,8 @@
     --ink: #edf2f7;
     --body: #c5cfd9;
     --muted: #8c9aa8;
+    --chat: #d4bfa0;
+    --smile: #e8cb9a;
     --rule: #1f2935;
     --link: #dce5ee;
     --link-hover: #7dc4ec;
@@ -175,10 +179,25 @@ p {
 .note {
   color: var(--muted);
   font-size: 0.935rem;
-  margin-bottom: 24px;
+  margin-bottom: 10px;
+}
+
+.chat {
+  color: var(--chat);
+  font-size: 0.935rem;
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+.smile {
+  font-style: normal;
+  color: var(--smile);
+  letter-spacing: 0.04em;
+  margin-left: 2px;
 }
 
 .links {
+  margin-top: 24px;
   padding-top: 20px;
   border-top: 1px solid var(--rule);
   display: flex;
