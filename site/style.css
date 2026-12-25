@@ -178,10 +178,6 @@ p {
   margin-bottom: 24px;
 }
 
-.nowrap {
-  white-space: nowrap;
-}
-
 .links {
   padding-top: 20px;
   border-top: 1px solid var(--rule);
